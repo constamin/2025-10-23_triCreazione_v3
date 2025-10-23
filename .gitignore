@@ -1,0 +1,15 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore backup files
+*.backup
+*_backup.html
+*_old.*
+
+# Ignore development files
+.vscode/
+.idea/
+
+# Keep empty directories
+!.gitkeep
